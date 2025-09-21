@@ -1,0 +1,290 @@
+body,
+html {
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background-color: black;
+}
+
+.hero {
+    position: relative;
+    height: 100vh;
+    color: white;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("assets/netflix.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.header {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    height: 50px;
+}
+
+.top-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.language-select {
+    padding: 5px;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: 1px solid white;
+    border-radius: 3px;
+}
+
+.big {
+    font-weight: 900;
+    font-size: 20px;
+}
+
+.sign-in {
+    padding: 6px 12px;
+    background-color: red;
+    color: white;
+    width: 100px;
+    height: 35px;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+}
+
+.content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    top: 30%;
+    transform: translateY(-30%);
+    padding: 0 20px;
+}
+
+.content h1 {
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+
+.content p {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.small {
+    font-size: 1rem;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.email-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.email-form input {
+    padding: 10px 5px;
+    background: transparent;
+    border: 1px solid white;
+    border-radius: 8px;
+    width: 35%;
+}
+
+.email-form button {
+    background-color: red;
+    display: flex;
+    align-items: center;
+    height: 40px;
+    color: white;
+    gap: 8px;
+    width: 150px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    justify-content: center;
+    
+}
+
+.design {
+    padding: 30px 20px;
+    background-color: #000;
+    color: #fff;
+}
+
+.design h2 {
+    font-size: 24px;
+    font-weight: bold;
+
+}
+.trending {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    width: 100%;
+    height: 300px;
+}
+.trending img{
+    border-radius: 12px;
+    transition: 0.5s all;
+}
+.trending img:hover{
+    box-shadow: 0px 0px 15px 5px red;
+    transform: scale(1.2);
+    transition: 0.8s ease-out;
+}
+
+.arrow {
+    width: 25px;
+}
+.reasons{
+background-color: black;
+color: white;
+}
+.more{
+    background-color: black;
+    display: flex;
+    color: white;
+    gap: 2rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.more div{
+    background: linear-gradient(-45deg, purple, tomato);
+    height: 220px;
+font-size: large;
+font-weight: bold;
+font-style: italic;
+    border-radius: 8px;
+    padding: 1rem;
+    width: 250px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+
+}
+.erm{
+    margin-top: 20px;
+     color: white;
+    display: flex;
+    flex-direction: column;
+}
+.erm details{
+    background-color: #222;
+    margin-bottom: 10px;
+    border: 1px solid #444;
+}
+.erm summary{
+    width: 100%;
+    background: none;
+    border: none;
+    color: white;
+    text-align: left;
+    padding: 15px 20px;
+    font-size: 16px;
+    
+
+}
+.erm p{
+    padding: 0px 20px 20px;
+    
+    color: #ccc;
+    font-size: 15px;
+}
+.ready{
+    display: flex;
+    justify-content: left;
+    align-items: left;
+    width: 100%;
+    gap: 10px;
+    margin-top: 10px;
+    color: white;
+    flex-direction: column;
+}
+.ready p{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.ready input{
+    padding: 10px 5px;
+    background: transparent;
+    border: 1px solid white;
+    border-radius: 5px;
+    height: 28px;
+    margin-top: 2px;
+    width: 40%;
+    font-size: 18px;
+}
+.ready button{
+     background-color: red;
+    display: flex;
+    align-items: center;
+    height: 50px;
+    color: white;
+    gap: 8px;
+    width: 240px;
+    font-size: 23px;
+    border: none;
+    border-radius: 5px;
+    justify-content: center;
+    font-weight: bold;
+}
+.ready button img{
+    width: 35px;
+}
+.gold{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+.aiit{
+    background-color: black;
+    text-decoration: none;
+    color: white;
+}
+.first{
+    display: flex;
+    flex-direction: column;
+    color: white;
+    gap: 10px;
+}
+.idk{
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    align-items: center;
+    gap: 10rem;
+}
+
+.first a{
+    color: white;
+    font-size: 20px;
+    
+}
+.initial{
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+}
+.initial a{
+    color: white;
+    font-size: 15px;
+}
+::placeholder{
+    color: white;
+}
